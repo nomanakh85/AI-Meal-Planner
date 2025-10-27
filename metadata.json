@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gemini Gourmet: AI Food Planner",
+  "description": "An AI-powered food planner that helps you generate meal plans, edit food photos, create stunning food videos, and provides a voice assistant chef for real-time cooking guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
